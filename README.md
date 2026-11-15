@@ -5,11 +5,13 @@ ship a signed, notarized build outside the Mac App Store.
 
 | Cask | App | |
 | --- | --- | --- |
+| `logten-assistant` | [LogTen Assistant](https://riscfuture.github.io/LogTen-Assistant/) | Audits a LogTen logbook and checks it against part 61 currency rules |
 | `subtrack` | [SubTrack](https://riscfuture.github.io/SubTrack/) | Removes unwanted audio and subtitle tracks from video files |
 | `zephyr` | [Zephyr](https://zephyrmac.app/) | A native Dropbox client for the Finder |
 
-Both casks install the direct-download edition, which carries a command-line tool
-the App Store edition cannot include. Install one edition or the other, not both.
+The SubTrack and Zephyr casks install the direct-download edition, which carries a
+command-line tool the App Store edition cannot include. Install one edition or the
+other, not both.
 
 ## Installing
 
@@ -34,7 +36,7 @@ cask "zephyr"
 
 ## Updating
 
-Both apps update themselves, so they are marked `auto_updates` and `brew upgrade`
+The apps update themselves, so they are marked `auto_updates` and `brew upgrade`
 leaves them alone. To take a new version through Homebrew instead:
 
 ```sh
