@@ -1,6 +1,6 @@
 cask "logten-assistant" do
   version "1.0"
-  sha256 "03341a7340d51b7e79deeea2016844280ca71d7b20cb16660414265b43c12f9e"
+  sha256 "75bb506a73ab2623aad6b56a4477b063586592656f4843381973b27363b44ed4"
 
   url "https://github.com/RISCfuture/LogTen-Assistant/releases/download/#{version}/LogTen-Assistant-#{version}.dmg"
   name "LogTen Assistant"
