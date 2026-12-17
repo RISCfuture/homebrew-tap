@@ -1,6 +1,6 @@
 cask "zephyr" do
-  version "2.0.2"
-  sha256 "a66c6dee72f98a5efd70f7daa9e5ab8d1ee618bc38fb6db1877fa96de9f3db71"
+  version "2.1"
+  sha256 "c8af625e445a7ebbbf87abdfaec802da2e542a17e5c931d43c08d37658151610"
 
   url "https://github.com/RISCfuture/Zephyr/releases/download/#{version}/Zephyr-#{version}.pkg"
   name "Zephyr"
